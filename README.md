@@ -1,4 +1,4 @@
-<h1>Hi, I'm Minh Nguyen</h1>
+<h1>Hi, I'm Hoang Minh Nguyen (Minh)</h1>
 
 Computer science student at **DePaul University** (minor in data science, graduating June 2027).
 
