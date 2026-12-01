@@ -1,6 +1,6 @@
 <h1>Hi, I'm Minh Nguyen</h1>
 
-Computer science student at **DePaul University** (minor in data science, graduating June 2027). I do undergraduate research in health data and visualization, and I build software that models how real systems behave.
+Computer science student at **DePaul University** (minor in data science, graduating June 2027).
 
 **[Portfolio](https://minhnguyen3001.github.io/Website/)** · **[LinkedIn](https://www.linkedin.com/in/-minh-h-nguyen-/)** · **[Email](mailto:MNGUYE93@depaul.edu)**
 
