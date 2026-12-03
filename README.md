@@ -8,6 +8,7 @@ Computer science student at **DePaul University** (minor in data science, gradua
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [**Cuecordia**](https://github.com/minhnguyen3001/Cuecordia) · [live demo](https://minhnguyen3001.github.io/Cuecordia/) | A simulated home robot that combines speech, pointing and gaze, drives when the cues agree and asks when they don't | Python, ROS 2, Nav2, Gazebo, MediaPipe |
 | [**Ptah**](https://github.com/minhnguyen3001/Ptah) · [live demo](https://minhnguyen3001.github.io/Ptah/) | A real-world city simulator in the browser: redesign real streets in 3D and watch thousands of simulated people react | TypeScript, React, three.js, Web Workers |
 | [**CHW notes & ER readmissions**](https://github.com/minhnguyen3001/SUHI_Synthetic) | Research with the Sinai Urban Health Institute on whether community health worker notes help predict 30-day readmissions; presented at CAURS 2025 | Python, pandas, LLMs, Yule's Q |
 | [**Neurobazaar**](https://github.com/minhnguyen3001/Neurobazaar) | VIDA Lab's browser-based scientific visualization platform; I built its JWT authentication and session isolation | Django, DRF, JWT, trame, VTK |
@@ -40,6 +41,8 @@ Computer science student at **DePaul University** (minor in data science, gradua
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claudecode&logoColor=white)](https://claude.ai/code)
