@@ -2,7 +2,7 @@
 
 Computer science student at **DePaul University** (minor in data science, graduating June 2027).
 
-**[Portfolio](https://minhnguyen3001.github.io/Website/)** · **[LinkedIn](https://www.linkedin.com/in/-minh-h-nguyen-/)** · **[Email](mailto:MNGUYE93@depaul.edu)**
+**[Portfolio](https://minhnguyen3001.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/-minh-h-nguyen-/)** · **[Email](mailto:MNGUYE93@depaul.edu)**
 
 ## Featured work
 
@@ -14,7 +14,7 @@ Computer science student at **DePaul University** (minor in data science, gradua
 | [**Neurobazaar**](https://github.com/minhnguyen3001/Neurobazaar) | VIDA Lab's browser-based scientific visualization platform; I built its JWT authentication and session isolation | Django, DRF, JWT, trame, VTK |
 | [**CovAgent**](https://github.com/minhnguyen3001/Software_Testing_Automation_Tool) | An AI agent that writes tests, reads coverage and closes the gaps over the Model Context Protocol | Python, FastMCP, Java, JUnit, JaCoCo |
 | [**S&P 500 analysis**](https://github.com/minhnguyen3001/S-P500_Stocks_Analysis) | Clustering and sector classification of 502 companies, and why financials alone only partly predict sector | R, random forests, K-means, PCA |
-| [**Portfolio website**](https://github.com/minhnguyen3001/Website) | This profile's website: static Next.js site with project windows, LaTeX documents and automated tests | Next.js, TypeScript, Tailwind, Playwright |
+| [**Portfolio website**](https://github.com/minhnguyen3001/minhnguyen3001.github.io) | This profile's website: static Next.js site with project windows, LaTeX documents and automated tests | Next.js, TypeScript, Tailwind, Playwright |
 
 ## Research
 
